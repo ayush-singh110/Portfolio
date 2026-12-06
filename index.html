@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayush Singh — AI/ML Engineer · GenAI &amp; Data Science</title>
+    <meta
+      name="description"
+      content="Portfolio of Ayush Singh — AI/ML Engineer specializing in Machine Learning, Deep Learning, NLP, Generative AI, Agentic Workflows, and Data Science."
+    />
+    <meta name="theme-color" content="#08090c" />
+
+    <!-- Preconnect & Google Fonts: Syne + Instrument Serif + Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Scroll-driven progress indicator (progressive enhancement + JS fallback) -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Subtle structural ambient grid -->
+    <div class="ambient-backdrop" aria-hidden="true"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Ayush Singh home">
+          <span class="brand-mark" aria-hidden="true">AS</span>
+          <span class="brand-text">
+            <span class="brand-name">Ayush Singh</span>
+            <span class="brand-meta">ML · DL · NLP · GenAI</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#stack">Stack</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <span class="live-clock" id="live-clock" title="Local time in Gurgaon, India">
+            IST --:--
+          </span>
+          <button
+            type="button"
+            class="cmd-trigger"
+            id="open-palette-btn"
+            aria-label="Open command palette"
+          >
+            <span>Index</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 01 / HERO -->
+      <section id="top" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-availability">AI / ML · Deep Learning · NLP · GenAI</span>
+            </div>
+
+            <h1 class="hero-title">Ayush Singh</h1>
+            <p class="hero-subheadline">
+              Engineering <span class="serif-accent">reliable</span> intelligent systems.
+            </p>
+
+            <p class="hero-lead" id="hero-summary"></p>
+
+            <div class="hero-cta-row">
+              <a href="#systems" class="btn btn-primary">
+                <span>Inspect Systems</span>
+                <span class="btn-arrow" aria-hidden="true">↘</span>
+              </a>
+              <a
+                id="hero-github-link"
+                href="https://github.com/ayush-singh110"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <span>GitHub @ayush-singh110</span>
+              </a>
+              <a
+                id="hero-linkedin-link"
+                href="https://www.linkedin.com/in/ayush-singh-832050288/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <span>LinkedIn ↗</span>
+              </a>
+              <button type="button" class="btn btn-ghost" id="copy-email-hero">
+                <span>Copy Email</span>
+              </button>
+            </div>
+            <p class="copy-feedback" id="hero-copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- Interactive Latent-Space Topology Widget -->
+          <aside class="latent-panel" aria-label="Interactive AI domain topology">
+            <div class="latent-panel-header">
+              <div class="latent-title-group">
+                <span class="mono-kicker">LATENT_TOPOLOGY.SIM</span>
+                <span class="latent-subtitle">Click a domain node to filter systems</span>
+              </div>
+              <button
+                type="button"
+                class="motion-toggle"
+                id="toggle-canvas-btn"
+              >
+                Pause
+              </button>
+            </div>
+
+            <div class="latent-canvas-wrap">
+              <canvas
+                id="latent-canvas"
+                aria-label="Interactive graph showing Machine Learning, Deep Learning, NLP, GenAI, and Data Science connections"
+              ></canvas>
+              <div class="latent-node-overlay" id="latent-node-buttons">
+                <button type="button" class="node-chip" data-domain="genai">
+                  <span class="node-dot cyan"></span>GenAI &amp; Agents
+                </button>
+                <button type="button" class="node-chip" data-domain="ml-ds">
+                  <span class="node-dot amber"></span>ML &amp; Data Science
+                </button>
+                <button type="button" class="node-chip" data-domain="dl-nlp">
+                  <span class="node-dot ivory"></span>Deep Learning &amp; NLP
+                </button>
+              </div>
+            </div>
+
+            <div class="latent-panel-footer">
+              <span class="mono-dim" id="latent-readout">
+                ACTIVE_LENS: ALL_SYSTEMS · 8 INDEXED REPOS
+              </span>
+              <span class="mono-dim">GURGAON, INDIA</span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Telemetry Metric Strip -->
+        <div class="container">
+          <div class="telemetry-strip" id="telemetry-strip" aria-label="Key achievements and metrics"></div>
+        </div>
+      </section>
+
+      <!-- 02 / SELECTED SYSTEMS -->
+      <section id="systems" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">01 // SELECTED SYSTEMS &amp; RESEARCH</p>
+              <h2 class="section-title">
+                From vector routers to <span class="serif-accent">production</span> ML pipelines.
+              </h2>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by AI domain" id="domain-filters"></div>
+          </div>
+
+          <div class="projects-grid" id="projects-grid"></div>
+
+          <!-- Creative Side Craft Banner (Playerr) -->
+          <div class="craft-banner" id="craft-banner"></div>
+        </div>
+      </section>
+
+      <!-- 03 / CAPABILITY CONSTELLATION -->
+      <section id="stack" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">02 // TECHNICAL CAPABILITY MATRIX</p>
+              <h2 class="section-title">
+                Models, orchestration &amp; <span class="serif-accent">cloud</span> infrastructure.
+              </h2>
+            </div>
+            <p class="section-note">
+              Spanning classical ML &amp; statistical data science to multi-node LangGraph agents and AWS deployment.
+            </p>
+          </div>
+
+          <div class="stack-grid" id="stack-grid"></div>
+        </div>
+      </section>
+
+      <!-- 04 / ACHIEVEMENTS & CERTIFICATIONS -->
+      <section id="credentials" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">03 // COMPETITIVE &amp; CERTIFIED</p>
+              <h2 class="section-title">
+                Hackathon rankings &amp; <span class="serif-accent">credentials.</span>
+              </h2>
+            </div>
+          </div>
+          <div class="timeline-list" id="credentials-list"></div>
+        </div>
+      </section>
+
+      <!-- 05 / CONTACT TERMINAL -->
+      <section id="contact" class="section section-contact">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-main">
+              <p class="section-kicker">04 // INITIATE CONVERSATION</p>
+              <h2 class="contact-title">
+                Let’s build <span class="serif-accent">high-signal</span> AI together.
+              </h2>
+              <p class="contact-desc">
+                Open to AI/ML, Generative AI, NLP, and Data Science collaborations, research, and engineering challenges.
+              </p>
+
+              <div class="contact-links" id="contact-links"></div>
+            </div>
+
+            <form class="contact-composer" id="contact-composer">
+              <div class="composer-bar">
+                <span class="mono-kicker">MESSAGE_DISPATCH.MAILTO</span>
+                <span class="mono-dim">ayushsingh200411@gmail.com</span>
+              </div>
+
+              <label class="field">
+                <span>Your Name / Team</span>
+                <input type="text" name="sender" placeholder="e.g. Ananya · ML Platform Team" required />
+              </label>
+
+              <label class="field">
+                <span>Topic</span>
+                <input
+                  type="text"
+                  name="subject"
+                  placeholder="GenAI Collaboration · ML Engineering"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span>Brief</span>
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="Share context about the role, dataset, or system..."
+                  required
+                ></textarea>
+              </label>
+
+              <div class="composer-actions">
+                <button type="submit" class="btn btn-primary">Compose in Mail App ↗</button>
+                <span class="mono-dim" id="composer-status" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="footer-year">2026</span> Ayush Singh · Gurgaon, India</span>
+        <span class="mono-dim">Built with semantic HTML, Scroll-Driven CSS &amp; Top-Layer Dialogs</span>
+      </div>
+    </footer>
+
+    <!-- PROJECT ARCHITECTURE INSPECTOR DIALOG -->
+    <dialog id="project-dialog" class="case-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <div class="dialog-topbar">
+          <span class="mono-kicker" id="dialog-kicker">SYSTEM_CASE_STUDY</span>
+          <button type="button" class="dialog-close" id="dialog-close-btn" aria-label="Close case study">
+            ESC ✕
+          </button>
+        </div>
+
+        <div class="dialog-body" id="dialog-body">
+          <div class="dialog-header">
+            <h3 class="dialog-title" id="dialog-title"></h3>
+            <p class="dialog-subtitle" id="dialog-subtitle"></p>
+          </div>
+
+          <div class="dialog-metrics" id="dialog-metrics"></div>
+
+          <div class="dialog-section">
+            <h4 class="dialog-section-label">Interactive Architecture Pipeline</h4>
+            <p class="dialog-hint">Select any node to inspect stage inputs, models, and latency/accuracy trade-offs.</p>
+            <div class="pipeline-nodes" id="dialog-pipeline-nodes" role="tablist" aria-label="Pipeline stages"></div>
+            <div class="pipeline-inspector" id="dialog-pipeline-inspector" role="tabpanel"></div>
+          </div>
+
+          <div class="dialog-section">
+            <h4 class="dialog-section-label">Engineering Highlights</h4>
+            <ul class="dialog-highlights" id="dialog-highlights"></ul>
+          </div>
+
+          <div class="dialog-section">
+            <h4 class="dialog-section-label">Verified Tech Stack</h4>
+            <div class="tag-cloud" id="dialog-stack"></div>
+          </div>
+
+          <div class="dialog-footer">
+            <a
+              id="dialog-repo-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Open Repository on GitHub ↗
+            </a>
+            <button type="button" class="btn btn-ghost" id="dialog-close-footer-btn">
+              Close Inspector
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- COMMAND PALETTE DIALOG (Ctrl+K) -->
+    <dialog id="palette-dialog" class="palette-dialog" aria-labelledby="palette-heading">
+      <div class="palette-shell">
+        <div class="palette-search-row">
+          <label for="palette-input" class="sr-only">Jump to section, project, or action</label>
+          <input
+            type="text"
+            id="palette-input"
+            class="palette-input"
+            placeholder="Jump to a project, domain, or action (e.g. 'Agent', 'WebAegis', 'Copy')..."
+            autocomplete="off"
+          />
+          <button type="button" class="dialog-close" id="palette-close-btn" aria-label="Close palette">
+            ESC
+          </button>
+        </div>
+        <h2 id="palette-heading" class="sr-only">Quick navigation index</h2>
+        <div class="palette-list" id="palette-list" role="listbox"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
